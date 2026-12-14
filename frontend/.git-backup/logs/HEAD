@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 06f86d8c7f20a885442b9bb331bafc0071e7a857 basu07i1 <basantbasu1078@gmail.com> 1796887801 +0530	commit (initial): Initialize project using Create React App
+06f86d8c7f20a885442b9bb331bafc0071e7a857 0566c59a25c48bb600bd4df6867b5de6f1f91aff basu07i1 <basantbasu1078@gmail.com> 1797231955 +0530	commit: Initial Setup
+0566c59a25c48bb600bd4df6867b5de6f1f91aff 0566c59a25c48bb600bd4df6867b5de6f1f91aff basu07i1 <basantbasu1078@gmail.com> 1797232039 +0530	checkout: moving from main to project-structure
+0566c59a25c48bb600bd4df6867b5de6f1f91aff 57f76335b39a171b6efa2101a0b398a314d68caf basu07i1 <basantbasu1078@gmail.com> 1797247127 +0530	commit: component structure setup
+57f76335b39a171b6efa2101a0b398a314d68caf 57f76335b39a171b6efa2101a0b398a314d68caf basu07i1 <basantbasu1078@gmail.com> 1797247182 +0530	checkout: moving from project-structure to home-component
