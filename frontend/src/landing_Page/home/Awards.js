@@ -1,119 +1,43 @@
-// import React from 'react'
-
-// function Awards() {
-//     return ( 
-//         <div className='container mt-5'>
-//             <div className='row'>
-//                 <div className='col-6'>
-//                     <img src='media/images/largestBroker.svg' />
-
-//                 </div>
-//                 <div className='col-6'>
-//                     <h1>Largest Stock Broker In India</h1>
-//                     <p>2+ million Zerodha clients contribute to over 15% of all retail order volume in India daily by trading and investing in:</p>
-
-
-//                     <div className='row'>
-//                         <div className='col-6'>
-//                     <ul>
-//                         <li>
-//                             <p>Futures and Options</p>
-//                         </li>
-//                         <li>
-//                             <p>Commodity derivatives</p>
-//                         </li>
-//                         <li>
-//                             <p>Currency derivatives</p>
-//                         </li>
-                       
-//                     </ul>
-
-//                         </div>
-
-//                     </div>
-
-//                     <div className='row'>
-//                     <div className='col-6'>
-//                     <ul>
-//                         <li>
-//                             <p>Futures and Options</p>
-//                         </li>
-//                         <li>
-//                             <p>Commodity derivatives</p>
-//                         </li>
-//                         <li>
-//                             <p>Currency derivatives</p>
-//                         </li>
-                       
-//                     </ul>
-
-//                     </div>
-//                     </div>
-
-                    
-
-
-//                 </div>
-
-//             </div>
-
-//         </div>
-//      );
-// }
-
-// export default Awards;
-
-
-
-
-
-
-
 import React from "react";
+import "./Awards.css";
 
 function Awards() {
   return (
-    <div className="container mt-5">
-      <div className="row">
-        <div className="col-6 p-5">
-          <img src="media/images/largestBroker.svg" />
+    <div className="awards-container">
+      <div className="awards-image">
+        <img
+          src="/media/images/largestBroker.svg"
+          alt="Largest stock broker"
+        />
+      </div>
+
+      <div className="awards-content">
+        <h1>Largest stock broker in India</h1>
+
+        <p className="awards-description">
+          2+ million Zerodha clients contribute to over 15% of all retail
+          order volumes in India daily by trading and investing in:
+        </p>
+
+        <div className="awards-lists">
+          <ul>
+            <li>Futures and Options</li>
+            <li>Commodity derivatives</li>
+            <li>Currency derivatives</li>
+          </ul>
+
+          <ul>
+            <li>Stocks & IPOs</li>
+            <li>Direct mutual funds</li>
+            <li>Bonds and Govt. Securities</li>
+          </ul>
         </div>
-        <div className="col-6 p-5 mt-5">
-          <h1>Largest stock broker in India</h1>
-          <p className="mb-5">
-            2+ million Zerodha clients contribute to over 15% of all retail
-            order volumes in India daily by trading and investing in:
-          </p>
-          <div className="row">
-            <div className="col-6">
-              <ul>
-                <li>
-                  <p>Futures and Options</p>
-                </li>
-                <li>
-                  <p>Commodity derivatives</p>
-                </li>
-                <li>
-                  <p>Currency derivatives</p>
-                </li>
-              </ul>
-            </div>
-            <div className="col-6">
-              <ul>
-                <li>
-                  <p>Stocks & IPOs</p>
-                </li>
-                <li>
-                  <p>Direct mutual funds</p>
-                </li>
-                <li>
-                  <p>Bonds and Govt. Securities</p>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <img src="media/images/pressLogos.png" style={{ width: "90%" }} />
-        </div>
+
+        <img
+          className="press-logos"
+          src="/media/images/pressLogos.png"
+          alt="Press logos"
+        />
       </div>
     </div>
   );
