@@ -1,17 +1,23 @@
 import React from "react";
+import "./Products.css";
 
-function RightSection({ imageURL, productName, productDesription, learnMore }) {
+function RightSection({ 
+  imageURL,
+  productName, 
+  productDesription, 
+  learnMore 
+}) {
   return (
-    <div className="container mt-5">
-      <div className="row">
-        <div className="col-6 p-5 mt-5">
+    <div className="product-container">
+      <div className="product-row">
+        <div className="product-text">
           <h1>{productName}</h1>
           <p>{productDesription}</p>
           <div>
             <a href={learnMore}>Learn More</a>
           </div>
         </div>
-        <div className="col-6">
+        <div className="product-image">
           <img src={imageURL} />
         </div>
       </div>

@@ -1,0 +1,32 @@
+
+.hero-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  border-top: 1px solid #dee2e6;
+  padding: 40px 50px;
+  color: #666;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.hero-column {
+  flex: 1;
+  width: 50%;
+  min-width: 0;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+  }
+
+  .hero-column {
+    width: 100%;
+  }
+}

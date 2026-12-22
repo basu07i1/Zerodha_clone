@@ -1,4 +1,5 @@
 import React from "react";
+import "./Hero.css";
 
 function Hero() {
   return (
@@ -12,10 +13,10 @@ function Hero() {
       </div>
 
       <div
-        className="row p-5 mt-5 border-top text-muted"
+        className="hero-content"
         style={{ lineHeight: "1.8", fontSize: "1.2em" }}
       >
-        <div className="col-6 p-5">
+        <div className="hero-column">
           <p>
             We kick-started operations on the 15th of August, 2010 with the goal
             of breaking all barriers that traders and investors face in India in
@@ -33,7 +34,7 @@ function Hero() {
             all Indian retail trading volumes.
           </p>
         </div>
-        <div className="col-6 p-5">
+        <div className="hero-column">
           <p>
             In addition, we run a number of popular open online educational and
             community initiatives to empower retail traders and investors.
@@ -57,3 +58,6 @@ function Hero() {
 }
 
 export default Hero;
+
+
+

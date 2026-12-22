@@ -1,0 +1,81 @@
+
+/* Common product section */
+.product-container {
+  max-width: 1100px;
+  margin: 80px auto;
+  padding: 0 30px;
+}
+
+/* Flex layout */
+.product-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* Image section */
+.product-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Text section */
+.product-text {
+  flex: 1;
+  padding: 30px;
+}
+
+.product-text h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.product-text p {
+  color: #666;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.product-text a {
+  text-decoration: none;
+  color: #387ed1;
+}
+
+/* Store badges */
+.store-badges {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.store-badges img {
+  width: 140px;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .product-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .product-image,
+  .product-text {
+    width: 100%;
+  }
+
+  .product-text {
+    padding: 15px;
+  }
+}
