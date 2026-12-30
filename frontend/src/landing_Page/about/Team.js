@@ -20,7 +20,7 @@ function Team() {
           />
           <h4 className="team-name">Nithin Kamath</h4>
           <h6>Founder, CEO</h6>
-        
+         s
         <div className="team-designation">
           <p>
             Nithin bootstrapped and founded Zerodha in 2010 to overcome the

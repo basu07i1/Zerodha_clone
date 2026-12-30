@@ -1,0 +1,73 @@
+
+.universe-container {
+  padding-top: 50px;
+  padding-bottom: 60px;
+}
+
+/* Heading */
+.universe-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.universe-heading h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.universe-heading p {
+  font-size: 18px;
+  color: #666;
+}
+
+/* Force 3 columns and 2 rows */
+.universe-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(2, auto);
+  column-gap: 30px;
+  row-gap: 65px;
+  width: 100%;
+}
+
+/* Individual partner */
+.universe-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.universe-item img {
+  width: 200px;
+  height: 65px;
+  object-fit: contain;
+}
+
+.universe-item p {
+  margin-top: 15px;
+  color: #777;
+  font-size: 16px;
+}
+
+/* Signup button */
+.signup-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+}
+
+.signup-btn {
+  background-color: #387ed1;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 15px 55px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background-color: #222;
+}
