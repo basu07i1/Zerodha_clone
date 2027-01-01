@@ -1,0 +1,154 @@
+
+/* Main Hero Section */
+#supportHero {
+  background-color: #387ed1;
+  min-height: 500px;
+  width: 100%;
+  padding: 50px 60px;
+  color: white;
+  box-sizing: border-box;
+}
+
+/* Top Header */
+.support-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1320px;
+  margin: 0 auto 85px auto;
+  padding: 0 20px;
+}
+
+.support-header h4 {
+  color: white;
+  font-size: 24px;
+  margin: 0;
+  font-weight: 500;
+}
+
+.support-header a {
+  color: white;
+  text-decoration: underline;
+  font-size: 16px;
+}
+
+/* Two Column Layout */
+.support-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  max-width: 1320px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Left Column */
+#supportLeft {
+  padding: 0 20px;
+  min-width: 0;
+}
+
+#supportLeft h1 {
+  color: white;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+/* Search Input */
+#supportLeft input {
+  width: 100%;
+  max-width: 650px;
+  padding: 20px;
+  font-size: 17px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Support Links */
+.supportLinks {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 12px 25px;
+  margin-top: 25px;
+}
+
+.supportLinks a {
+  color: white;
+  text-decoration: underline;
+  font-size: 17px;
+}
+
+/* Right Column */
+#supportRight {
+  padding: 0 20px;
+  min-width: 0;
+}
+
+#supportRight h1 {
+  color: white;
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+#supportRight ol {
+  padding-left: 20px;
+  margin-top: 0;
+}
+
+#supportRight li {
+  color: white;
+  font-size: 17px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+#supportRight li a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Common Links */
+#supportHero a:hover {
+  color: #dcecff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #supportHero {
+    padding: 30px 20px;
+  }
+
+  .support-header {
+    margin-bottom: 40px;
+    padding: 0 10px;
+  }
+
+  .support-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  #supportLeft,
+  #supportRight {
+    padding: 10px;
+  }
+
+  #supportLeft h1,
+  #supportRight h1 {
+    font-size: 23px;
+  }
+
+  #supportLeft input {
+    max-width: 100%;
+  }
+
+  .supportLinks {
+    gap: 12px 18px;
+  }
+}

@@ -1,0 +1,74 @@
+
+/* Main pricing container */
+.pricing-container {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+/* Heading section */
+.pricing-heading {
+  padding: 40px 15px;
+  border-bottom: 1px solid #dee2e6;
+  margin-bottom: 40px;
+}
+
+.pricing-heading h1 {
+  font-size: 42px;
+  font-weight: 500;
+}
+
+.pricing-heading h3 {
+  font-weight: 400;
+}
+
+/* Three-column layout */
+.pricing-features {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  margin: 0;
+}
+
+/* Individual pricing column */
+.pricing-card {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+/* Pricing images */
+.pricing-card img {
+  width: 100%;
+  max-width: 180px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 25px;
+}
+
+/* Pricing titles */
+.pricing-card h2 {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+/* Pricing descriptions */
+.pricing-card p {
+  color: #6c757d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Mobile responsive layout */
+@media (max-width: 767px) {
+  .pricing-features {
+    flex-wrap: wrap;
+  }
+
+  .pricing-card {
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+}
